@@ -1,0 +1,53 @@
+/* Reveal + motion */
+.reveal{
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.is-visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* KPI */
+.kpi{
+  font-weight: 900;
+  font-size: clamp(1.6rem, 2.6vw, 2.6rem);
+  color: var(--clay-600);
+}
+
+.hero{
+  border-radius: calc(var(--radius-xl) + .25rem);
+  color: var(--earth-100);
+}
+
+.hero .lead{
+  color: rgba(247,245,236,.92);
+}
+
+.page-header{
+  border-bottom: 1px solid rgba(36,59,42,.12);
+  padding-bottom: .75rem;
+  margin-bottom: 1.25rem;
+}
+
+.small-muted{ color: rgba(36,59,42,.72); font-size: .92rem; }
+
+.media-frame{
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(36,59,42,.10);
+}
+
+.progress-pill{
+  background: rgba(201,162,39,.18);
+  border: 1px solid rgba(201,162,39,.25);
+  color: var(--earth-900);
+  font-weight: 700;
+  border-radius: 999px;
+  padding: .35rem .75rem;
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+}

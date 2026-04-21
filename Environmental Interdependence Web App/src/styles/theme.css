@@ -1,0 +1,71 @@
+:root{
+  --earth-950:#142016;
+  --earth-900:#1b2a1f;
+  --earth-800:#243b2a;
+  --earth-700:#2f4f35;
+  --earth-600:#3e6b46;
+  --earth-500:#5a7d4e;
+  --earth-400:#8aa06b;
+  --earth-300:#b6b08a;
+  --earth-200:#e7e2cc;
+  --earth-100:#f7f5ec;
+
+  --clay-700:#7a4e33;
+  --clay-600:#8b5e3c;
+  --river-700:#264f60;
+  --river-600:#2f5f73;
+  --sun-500:#c9a227;
+
+  --radius-xl: 1.25rem;
+  --shadow-soft: 0 10px 30px rgba(20,32,22,.10);
+}
+
+body{
+  background: var(--earth-100);
+  color: var(--earth-900);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+a{ color: var(--river-600); text-decoration: none; }
+a:hover{ color: var(--earth-700); text-decoration: underline; }
+
+.bg-earth-gradient{
+  background: radial-gradient(circle at 20% 20%, rgba(201,162,39,.20), transparent 40%),
+              radial-gradient(circle at 75% 30%, rgba(47,95,115,.18), transparent 45%),
+              linear-gradient(180deg,var(--earth-900),var(--earth-700));
+}
+
+.card-soft{
+  border: 1px solid rgba(36,59,42,.12);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+  background: white;
+}
+
+.badge-tag{
+  background: rgba(90,125,78,.18);
+  border: 1px solid rgba(90,125,78,.25);
+  color: var(--earth-900);
+  font-weight: 650;
+}
+
+.btn-earth{
+  background: var(--earth-900);
+  border-color: var(--earth-900);
+  color: var(--earth-100);
+}
+.btn-earth:hover{
+  background: var(--earth-800);
+  border-color: var(--earth-800);
+  color: var(--earth-100);
+}
+
+.navbar-ei{
+  background: linear-gradient(90deg,var(--earth-900),var(--earth-700));
+}
+
+.footer-ei{
+  background: var(--earth-900);
+  color: var(--earth-200);
+}
